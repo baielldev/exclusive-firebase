@@ -1,0 +1,65 @@
+.MainContainer {
+  .MainContent {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    .sideBar {
+      .category {
+        width: 215px;
+        padding-top: 40px;
+        border-right: 1px solid #b3b3b3;
+        ul {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+          li {
+            font-weight: 400;
+            font-size: 16px;
+          }
+        }
+      }
+    }
+    .banner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 30px;
+      background: #000;
+      width: 100%;
+      max-width: 890px;
+      height: 344px;
+      .bannerText {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        .tittle {
+          display: flex;
+          align-items: center;
+          gap: 15px;
+          p {
+            font-weight: 400;
+            font-size: 16px;
+            color: #fff;
+          }
+        }
+        h1 {
+          width: 300px;
+          font-weight: 600;
+          font-size: 48px;
+          color: #fff;
+        }
+        .shop {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          a {
+            font-weight: 500;
+            font-size: 16px;
+            border-bottom: 1px solid #fff;
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.adminContainer {
+  padding-block: 30px;
+
+  .admin {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    input {
+      padding: 10px;
+    }
+
+    button {
+      width: 120px;
+      height: 30px;
+    }
+  }
+}

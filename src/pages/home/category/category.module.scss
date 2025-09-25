@@ -1,0 +1,58 @@
+.mainCategories {
+  padding-block: 50px;
+  .categoryTittle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    div {
+      width: 20px;
+      height: 40px;
+      border-radius: 5px;
+      background-color: rgba(219, 68, 68, 1);
+    }
+    p {
+      color: rgba(219, 68, 68, 1);
+      font-weight: 600;
+      font-size: 16px;
+    }
+  }
+  h1 {
+    font-weight: 600;
+    font-size: 36px;
+    padding-top: 10px;
+  }
+  .categoryCards {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #b3b3b3;
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-block: 60px;
+      width: 170px;
+      height: 145px;
+      border-radius: 5px;
+      border: 1px solid #000;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+      }
+      &:hover {
+        border: none;
+        background-color: rgba(219, 68, 68, 1);
+        transition: 2s;
+
+        .categoryIcon {
+          color: white;
+        }
+        p {
+          color: #fff;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+.hero {
+  padding-block: 50px;
+  .content {
+    width: 1170px;
+    height: 450px;
+    padding-inline: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #000;
+    .heroText {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      h4 {
+        font-weight: 600;
+        font-size: 16px;
+        color: rgba(0, 255, 102, 1);
+      }
+      h1 {
+        width: 440px;
+        font-weight: 600;
+        font-size: 48px;
+        color: #fff;
+      }
+      button {
+        margin-top: 20px;
+        width: 170px;
+        height: 55px;
+        border: none;
+        border-radius: 5px;
+        background: rgba(0, 255, 102, 1);
+        color: #fff;
+      }
+      .timer {
+        display: flex;
+        gap: 20px;
+        .timerBox {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+          background: #fff;
+          border-radius: 50%;
+          width: 62px;
+          height: 62px;
+          p {
+            font-weight: 600;
+            font-size: 16px;
+          }
+          span {
+            font-weight: 400;
+            font-size: 11px;
+          }
+        }
+      }
+    }
+    img {
+      width: 100%;
+      max-width: 555px;
+      height: 330px;
+    }
+  }
+}

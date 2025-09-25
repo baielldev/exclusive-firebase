@@ -1,0 +1,43 @@
+.servicesContainer {
+  padding-block: 80px;
+  padding-bottom: 110px;
+  .services {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    .servicesInfo {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      .opacity {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #c1c1c1;
+        border-radius: 50%;
+        width: 80px;
+        height: 80px;
+        .background {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 50%;
+          width: 58px;
+          height: 58px;
+          background: #000;
+        }
+      }
+      h4 {
+        font-weight: 600;
+        font-size: 20px;
+      }
+      p {
+        font-weight: 400;
+        font-size: 14px;
+      }
+    }
+  }
+}

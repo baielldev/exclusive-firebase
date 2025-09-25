@@ -1,0 +1,119 @@
+.salesContainer {
+  padding-block: 20px;
+  .sales {
+    display: flex;
+    flex-direction: column;
+    .salesTittle {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      div {
+        width: 20px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: rgba(219, 68, 68, 1);
+      }
+      p {
+        color: rgba(219, 68, 68, 1);
+        font-weight: 600;
+        font-size: 16px;
+      }
+    }
+    .salesContent {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+      gap: 20px;
+      h1 {
+        font-weight: 600;
+        font-size: 36px;
+        margin-right: 70px;
+      }
+      .timeBox {
+        text-align: center;
+
+        p {
+          font-size: 14px;
+          font-weight: 600;
+        }
+
+        h2 {
+          font-size: 32px;
+          font-weight: bold;
+        }
+      }
+
+      span {
+        font-size: 25px;
+        font-weight: bold;
+        padding-bottom: 6px;
+        color: rgba(224, 117, 117, 1);
+      }
+    }
+    .list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-block: 40px;
+      .listBox {
+        display: flex;
+        flex-direction: column;
+        width: 270px;
+        height: 350px;
+        gap: 10px;
+        .img {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 270px;
+          height: 250px;
+          border-radius: 5px;
+          background-color: rgba(245, 245, 245, 1);
+        }
+        .listText {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          h2 {
+            font-weight: 500;
+            font-size: 16px;
+          }
+          .price {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            p {
+              font-weight: 500;
+              font-size: 16px;
+            }
+          }
+          .rating {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            p {
+              font-weight: 600;
+              font-size: 14px;
+            }
+          }
+        }
+      }
+    }
+    .btn {
+      display: flex;
+      justify-content: center;
+
+      button {
+        width: 155px;
+        height: 55px;
+        border-radius: 5px;
+        background: rgba(219, 68, 68, 1);
+        color: #fff;
+        border: none;
+        font-weight: 500;
+        font-size: 16px;
+      }
+    }
+  }
+}

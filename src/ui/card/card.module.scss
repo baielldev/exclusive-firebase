@@ -1,0 +1,48 @@
+.listBox {
+  display: flex;
+  flex-direction: column;
+  width: 270px;
+  height: 350px;
+  gap: 10px;
+  .img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 270px;
+    height: 250px;
+    border-radius: 5px;
+    background-color: rgba(245, 245, 245, 1);
+    img {
+      width: 80%;
+      max-width: 190px;
+      height: 180px;
+    }
+  }
+  .listText {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    h2 {
+      font-weight: 500;
+      font-size: 16px;
+    }
+    .price {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      p {
+        font-weight: 500;
+        font-size: 16px;
+      }
+    }
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      p {
+        font-weight: 600;
+        font-size: 14px;
+      }
+    }
+  }
+}

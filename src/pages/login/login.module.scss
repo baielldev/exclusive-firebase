@@ -1,0 +1,61 @@
+.singUPContainer {
+  padding-block: 40px;
+  .singUp {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    img {
+      margin-left: -115px;
+      width: 100%;
+      max-width: 750px;
+    }
+    .singUp_text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+
+      h1 {
+        font-weight: 500;
+        font-size: 36px;
+        letter-spacing: 4%;
+        color: rgba(0, 0, 0, 1);
+      }
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(0, 0, 0, 1);
+      }
+      input {
+        width: 370px;
+        height: 32px;
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(0, 0, 0, 1);
+        border: none;
+        border-bottom: 1px solid #0000004d;
+      }
+      .btn_login {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 370px;
+        button {
+          width: 143px;
+          height: 56px;
+          border-radius: 4px;
+          background: rgba(219, 68, 68, 1);
+          border: none;
+          font-weight: 500;
+          font-size: 16px;
+          color: rgba(250, 250, 250, 1);
+        }
+        a {
+          font-weight: 400;
+          font-size: 16px;
+          color: rgba(219, 68, 68, 1);
+        }
+      }
+    }
+  }
+}

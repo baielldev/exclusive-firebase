@@ -1,0 +1,166 @@
+.arrivalsContainer {
+  .arrivals {
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-block: 20px;
+      div {
+        width: 20px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: rgba(219, 68, 68, 1);
+      }
+      p {
+        color: rgba(219, 68, 68, 1);
+        font-weight: 600;
+        font-size: 16px;
+      }
+    }
+    .arrivalsContent {
+      h1 {
+        font-weight: 600;
+        font-size: 36px;
+      }
+      .product {
+        display: flex;
+        gap: 30px;
+        padding-block: 40px;
+        .card {
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-end;
+          padding-inline: 30px;
+          gap: 20px;
+          width: 100%;
+          max-width: 570px;
+          height: 600px;
+          background: #000;
+          border-radius: 5px;
+          h3 {
+            font-weight: 600;
+            font-size: 24px;
+            color: #fff;
+            z-index: 1;
+          }
+          p {
+            width: 240px;
+            font-weight: 400;
+            font-size: 14px;
+            color: #fff;
+            z-index: 1;
+          }
+          a {
+            width: 80px;
+            font-weight: 500;
+            font-size: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 1);
+            margin-bottom: 40px;
+            color: #fff;
+            z-index: 1;
+          }
+          .playstation {
+            width: 100%;
+            position: absolute;
+            max-width: 510px;
+            height: 510px;
+          }
+        }
+        .products {
+          display: flex;
+          flex-direction: column;
+          gap: 30px;
+          .card2 {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            position: relative;
+            padding-inline: 30px;
+            gap: 20px;
+            width: 100%;
+            width: 570px;
+            height: 284px;
+            background: rgba(13, 13, 13, 1);
+            border-radius: 5px;
+            h3 {
+              font-weight: 600;
+              font-size: 24px;
+              color: #fff;
+              z-index: 1;
+            }
+            p {
+              width: 240px;
+              font-weight: 400;
+              font-size: 14px;
+              color: #fff;
+              z-index: 1;
+            }
+            a {
+              width: 80px;
+              font-weight: 500;
+              font-size: 16px;
+              border-bottom: 1px solid rgba(255, 255, 255, 1);
+              margin-bottom: 40px;
+              color: #fff;
+              z-index: 1;
+            }
+            .woman {
+              width: 100%;
+              left: 136px;
+              position: absolute;
+              max-width: 430px;
+              height: 285px;
+            }
+          }
+          .card3 {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            position: relative;
+            padding-inline: 30px;
+            gap: 10px;
+            width: 100%;
+            width: 270px;
+            height: 284px;
+            background: rgba(0, 0, 0, 1);
+            border-radius: 5px;
+            h3 {
+              font-weight: 600;
+              font-size: 24px;
+              color: #fff;
+              z-index: 1;
+            }
+            p {
+              width: 240px;
+              font-weight: 400;
+              font-size: 14px;
+              color: #fff;
+              z-index: 1;
+            }
+            a {
+              width: 80px;
+              font-weight: 500;
+              font-size: 16px;
+              border-bottom: 1px solid rgba(255, 255, 255, 1);
+              margin-bottom: 40px;
+              color: #fff;
+              z-index: 1;
+            }
+            .woman {
+              width: 100%;
+              position: absolute;
+              left: 42px;
+              max-width: 190px;
+              height: 222px;
+              bottom: 35px;
+            }
+          }
+        }
+        .small {
+          display: flex;
+          gap: 30px;
+        }
+      }
+    }
+  }
+}

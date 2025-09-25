@@ -1,0 +1,110 @@
+.contactContainer {
+  padding-block: 100px;
+  .contactTop {
+    p {
+      font-weight: 400;
+      font-size: 14px;
+      padding-bottom: 100px;
+    }
+  }
+  .mainContent {
+    display: flex;
+    gap: 30px;
+    .contactContent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px;
+      gap: 40px;
+      width: 340px;
+      height: 440px;
+      box-shadow: 8px 5px 8px 5px rgba(0, 0, 0, 0.05);
+
+      .contactInfo {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        .icon {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          .icons {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(219, 68, 68, 1);
+          }
+          h5 {
+            font-weight: 500;
+            font-size: 16px;
+          }
+        }
+      }
+      p {
+        font-weight: 400;
+        font-size: 14px;
+      }
+    }
+    .infoBox {
+      display: flex;
+      justify-content: center;
+      padding-block: 30px;
+      width: 800px;
+      height: 440px;
+      box-shadow: 8px 5px 8px 5px rgba(0, 0, 0, 0.05);
+
+      .box {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        .inputs {
+          display: flex;
+          gap: 15px;
+          input {
+            width: 235px;
+            height: 50px;
+            background-color: rgba(245, 245, 245, 1);
+            padding-inline: 15px;
+            border: none;
+            font-weight: 400;
+            font-size: 16px;
+            border-radius: 5px;
+          }
+        }
+        textarea {
+          width: 737px;
+          height: 200px;
+          border: none;
+          background-color: rgba(245, 245, 245, 1);
+          border-radius: 5px;
+          padding: 15px;
+          font-size: 14px;
+          resize: none;
+          outline: none;
+        }
+
+        textarea::placeholder {
+          font-weight: 400;
+          font-size: 16px;
+        }
+        .btn {
+          display: flex;
+          justify-content: end;
+          button {
+            width: 215px;
+            height: 56px;
+            font-weight: 500;
+            font-size: 16px;
+            background: rgba(219, 68, 68, 1);
+            border: none;
+            border-radius: 5px;
+            color: #ffff;
+          }
+        }
+      }
+    }
+  }
+}
